@@ -1,0 +1,25 @@
+[project]
+name = "shopify-support-bot"
+version = "0.1.0"
+description = "Drop-in tier-1 customer support agent for Shopify stores. Webhook receiver for orders, RAG over store FAQ, Claude-driven replies. $199-999/mo."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "anthropic>=0.39.0",
+    "httpx>=0.27.0",
+    "tenacity>=9.0.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

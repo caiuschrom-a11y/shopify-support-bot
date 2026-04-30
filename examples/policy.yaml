@@ -1,0 +1,42 @@
+store_name: Acme Outdoor Co.
+voice: friendly, direct, outdoorsy
+
+return_window_days: 60
+return_address: "Acme Outdoor Co., 123 Trailhead Rd, Boulder CO 80301"
+return_policy_url: https://acme-outdoor.example.com/returns
+shipping_cutoff_pst: "13:00"
+international_ships: true
+out_of_stock_action: offer waitlist signup with restock-date estimate
+
+escalate_on:
+  - damaged
+  - broken
+  - wrong item
+  - missing
+  - fraud
+  - chargeback
+  - lawsuit
+  - BBB
+  - attorney general
+  - recall
+
+faq:
+  - q: How long does shipping take?
+    a: |
+      Domestic ground: 3-5 business days from Colorado.
+      Domestic 2-day: order by 1pm PST for next-day pickup.
+      International: 7-21 business days depending on country.
+
+  - q: Do you offer free shipping?
+    a: Free domestic ground on orders $75+. Otherwise flat $9.95.
+
+  - q: Can I exchange instead of returning?
+    a: |
+      Yes. Email returns@acme-outdoor.example.com with the new size/color
+      and we'll generate a prepaid label. Exchange is free; refunds incur
+      a $5 restocking fee.
+
+  - q: Do you ship to APO/FPO addresses?
+    a: |
+      Yes — at standard domestic rates. Ground shipping only; expect
+      10-14 business days due to military mail handling.
